@@ -1,21 +1,21 @@
 <h1 align="center">Hi 👋, I'm Alyson Bergantini</h1>
-<h3 align="center">Developer Mobile | FullStack Junior from Brazil</h3>
+<h3 align="center"> Software Engineer | Product owner from Brazil</h3>
 
 - 🔭 I’m currently working at **i4pro**
 
-- 👨‍💻 I'm currently open to **freelance and projects**
+- 👨‍💻 I'm currently open to **new opportunities and freelances**
 
-- 🌱 I’m currently learning **Flutter, React, NodeJS, Typescript, Javascript, SQL**
+- 🌱 I’m currently learning **IA, Agentic Coding, Typescript, NextJs, NodeJs, SQL**
 
 - 👨‍💻 All of my projects are available at [github.com/fumalyson](github.com/fumalyson)
 
-- 💬 Ask me about **NodeJS, SQL**
+- 💬 Ask me about **IA, Products**
 
 - 📫 How to reach me **alysonbergantini@gmail.com**
 
-- 📄 Know about my experiences [4 Months Developer Junior at Paliari Eng. Software | 1 year Freelance developer | Currently Product Owner JR at i4pro](4 Months Developer Junior at Paliari Eng. Software | 1 year Freelance developer | Currently Product Owner JR at i4pro)
+- 📄 Know about my experiences [4 Months Developer Junior at Paliari Eng. Software | Currently Product Owner at i4pro](4 Months Developer Junior at Paliari Eng. Software | Currently Product Owner JR at i4pro)
 
-- ⚡ Fun fact **I was almost a professional csgo player**
+- ⚡ Fun fact **I was almost a professional CS2 (old csgo) player**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
