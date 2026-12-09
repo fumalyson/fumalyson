@@ -21,7 +21,7 @@
 <p align="left">
 <a href="https://twitter.com/fumalyson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="fumalyson" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/https://linkedin.com/in/alyson-fernando-de-araujo-bergantini-22739920a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://linkedin.com/in/alyson-fernando-de-araujo-bergantini-22739920a" height="30" width="40" /></a>
-<a href="https://instagram.com/@fumalyson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@fumalyson" height="30" width="40" /></a>
+<a href="https://instagram.com/fumalyson" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@fumalyson" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
